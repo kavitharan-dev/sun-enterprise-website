@@ -1,0 +1,621 @@
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M1 4h14v12H1zM15 9h4l4 4v3h-8"/><circle cx="5.5" cy="18.5" r="2"/><circle cx="18.5" cy="18.5" r="2"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+    <symbol id="i-head" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-hat" viewBox="0 0 24 24"><path d="M2 18h20v-2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1zM10 10V5h4v5M4 15v-3a6 6 0 0 1 6-6M14 6a6 6 0 0 1 6 6v3"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10l9-7 9 7v11H3z"/><path d="M9 21v-7h6v7"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h2M14 6h2M8 10h2M14 10h2M8 14h2M14 14h2"/></symbol>
+    <symbol id="i-road" viewBox="0 0 24 24"><path d="M4 22 9 2M20 22 15 2M12 4v3M12 11v3M12 18v3"/></symbol>
+    <symbol id="i-hotel" viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14"/><path d="M9 21v-5h6v5M8 10h2M14 10h2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.9.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5.1"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></symbol>
+    <symbol id="i-dig" viewBox="0 0 24 24"><path d="M2 20h11v-4H5l-1 2zM6 16v-3h5l2 3M11 13l4-8 5 3-2 4M18 12l2 4h-4"/><circle cx="4.5" cy="20" r=".5"/></symbol>
+    <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m15 12-8.4 8.4a2 2 0 0 1-2.8-2.8L12.2 9"/><path d="M17.6 15 22 10.6l-2-2-1 1-4.6-4.6a4 4 0 0 0-5.6 0L8 6l2 2 1-1 5 5"/></symbol>
+    <symbol id="i-crane" viewBox="0 0 24 24"><path d="M6 22V3l14 4H6M6 7l4-4M17 7v5M15 12h4v3h-4zM3 22h8M10 7v15"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><circle cx="18" cy="5" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3Zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6Zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5 1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5.3-.7.3-1.3.2-1.5-.1-.1-.3-.2-.6-.4Z"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- NAV -->
+<header class="nav" id="top">
+  <div class="topbar">
+    <div class="wrap topbar__in">
+      <span><svg class="ic ic--sm"><use href="#i-pin"/></svg>Main Road, Gopalapuram, Nilaveli</span>
+      <span class="topbar__tels"><svg class="ic ic--sm"><use href="#i-phone"/></svg><a href="tel:+94750683828">+94 75 068 3828</a><a href="tel:+94756422450">+94 75 642 2450</a><a href="tel:+94781440789">+94 78 144 0789</a></span>
+      <span class="open" id="open-now"><i></i><b>Mon–Sat</b> 8:30 AM – 5:00 PM · Sun 8:30 AM – 12:00 PM</span>
+      <span class="topbar__r">
+        <a href="tel:+94750683828"><svg class="ic ic--sm"><use href="#i-phone"/></svg>+94 75 068 3828</a>
+        <a href="https://wa.me/94750683828" target="_blank" rel="noopener"><svg class="ic ic--sm"><use href="#i-wa"/></svg>WhatsApp us</a>
+      </span>
+    </div>
+  </div>
+  <div class="wrap nav__in">
+    <a class="logo" href="#top" aria-label="Sun Enterprise home">
+      <img class="logo__img" src="assets/img/logo-se.png" alt="" width="46" height="46">
+      <span class="logo__text"><b>Sun <em>Enterprise</em></b><small>Construction · Materials · Hire</small></span>
+    </a>
+    <nav class="nav__links" id="menu" aria-label="Main">
+      <span class="nav__ind" aria-hidden="true"></span>
+      <div class="dd">
+        <a href="#catalog" data-spy="catalog"><svg class="ic nav__ic"><use href="#i-dig"/></svg>Equipment <svg class="ic ic--sm dd__chev"><use href="#i-chev"/></svg></a>
+        <div class="dd__menu mega">
+          <a class="mega__card" href="#hire-quote"><span><img src="assets/img/sl-excavator.webp" alt="" loading="lazy"></span><b>Excavator hire</b><small>With operator, hour or day</small></a>
+          <a class="mega__card" href="#hire-quote"><span><img src="assets/img/sl-jcb.webp" alt="" loading="lazy"></span><b>JCB backhoe</b><small>Trenches, clearing, loading</small></a>
+          <a class="mega__card" href="#hire-quote"><span><img src="assets/img/tipper.png" alt="" loading="lazy"></span><b>Tippers and lorries</b><small>Sand, metal and soil by the trip</small></a>
+          <div class="mega__cta">
+            <svg class="ic ic--lg"><use href="#i-phone"/></svg>
+            <b>Need a machine today?</b>
+            <p>Call the yard and we tell you what is free.</p>
+            <a class="btn btn--sm" href="#hire-quote">Get a hire quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <a href="#construction" data-spy="construction"><svg class="ic nav__ic"><use href="#i-home"/></svg>Construction</a>
+      <a href="#hardware" data-spy="hardware"><svg class="ic nav__ic"><use href="#i-hammer"/></svg>Hardware</a>
+      <a href="#builds" data-spy="builds"><svg class="ic nav__ic"><use href="#i-crane"/></svg>Projects</a>
+      <a href="#process" data-spy="process"><svg class="ic nav__ic"><use href="#i-route"/></svg>How it works</a>
+      <a href="#enquiry" data-spy="enquiry"><svg class="ic nav__ic"><use href="#i-help"/></svg>Enquiry</a>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__tel" href="tel:+94750683828"><svg class="ic"><use href="#i-phone"/></svg><span><small>Call the yard</small><b>+94 75 068 3828</b></span></a>
+      <a class="nav__basket" href="#shop" aria-label="Basket"><svg class="ic"><use href="#i-cart"/></svg><span class="count" id="basket-count">0</span></a>
+      <a class="btn btn--sm nav__cta" href="#quote">Get a quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+      <button class="burger" type="button" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1. HERO: scroll journey, foundation to keys -->
+<section class="journey" id="home" aria-labelledby="hero-h">
+  <div class="journey__stage">
+    <div class="scrub" id="scrub" data-frames="161" data-frames-m="210">
+      <picture><source media="(max-width:760px)" srcset="assets/scrub/v/f001.webp"><img class="scrub__poster" src="assets/scrub/f001.webp" alt="Our excavator loading sand into a tipper at the Nilaveli yard while the site engineer guides it" fetchpriority="high"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <span class="hot" style="--x:30%;--y:30%" data-at="0.15"><i></i>Excavator with operator</span>
+      <span class="hot" style="--x:62%;--y:44%" data-at="0.7"><i></i>Sand by the cube</span>
+    </div>
+    <div class="journey__shade"></div>
+
+    <div class="jtext is-on" data-step="0">
+      <p class="kicker">Nilaveli’s construction and hardware yard</p>
+      <h1 id="hero-h" class="hero__h">We build your home.<br><em>We supply every material.</em></h1>
+      <p class="hero__lead">Cement, steel, hardware, a JCB, an excavator and tippers. One call to Sun Enterprise in Nilaveli and your site has everything it needs.</p>
+      <ul class="hero__feats">
+        <li><svg class="ic"><use href="#i-truck"/></svg><span>Own fleet<br>and lorries</span></li>
+        <li><svg class="ic"><use href="#i-wrench"/></svg><span>Full<br>hardware shop</span></li>
+        <li><svg class="ic"><use href="#i-head"/></svg><span>One number<br>for everything</span></li>
+        <li><svg class="ic"><use href="#i-shield"/></svg><span>Site-ready<br>and safe</span></li>
+      </ul>
+      <div class="hero__ctas">
+        <a class="btn" href="#quote">Get a construction quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--ghost" href="#hardware">Shop hardware</a>
+      </div>
+      <p class="hero__note"><i></i>Free quote on WhatsApp, reply the same working day</p>
+    </div>
+    <div class="jtext" data-step="1"><p class="kicker">Stage 02 · Dig and clear</p><h2 class="hero__h">Our excavator digs<br><em>your foundation.</em></h2><p class="hero__lead">Site clearing, trenches and footings, with our own machine and operator.</p></div>
+    <div class="jtext" data-step="2"><p class="kicker">Stage 03 · Build</p><h2 class="hero__h">Blocks, steel, concrete,<br><em>laid by our crew.</em></h2><p class="hero__lead">Walls, slabs and roof, built from materials out of our own yard.</p></div>
+    <div class="jtext" data-step="3"><p class="kicker">Stage 04 · Supply</p><h2 class="hero__h">Every load arrives<br><em>on our own tippers.</em></h2><p class="hero__lead">Sand, metal and soil by the trip, to Nilaveli and the villages around it.</p></div>
+    <div class="jtext" data-step="4"><p class="kicker">Stage 05 · Handover</p><h2 class="hero__h">From the foundation<br><em>to your keys.</em></h2><div class="hero__ctas"><a class="btn" href="#quote">Get a construction quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a></div></div>
+
+    <div class="jrail" aria-hidden="true"><span>05</span><div class="jrail__line"><b id="jfill"></b><i id="jdot"></i></div><span>01</span></div>
+    <div class="jlevel" aria-hidden="true"><small id="jname">Plan</small><span>Stage <b id="jnum">01</b></span></div>
+    <div class="jcue" aria-hidden="true"><span></span>Scroll to build</div>
+  </div>
+</section>
+
+<!-- 2. CATALOG -->
+<section class="catalog" id="catalog">
+  <div class="wrap catalog__in">
+    <div class="catalog__lead">
+      <p class="eyebrow">Equipment and materials</p>
+      <h2 class="h2 h2--dark">The building yard<br>you can rely on</h2>
+      <p>Machines with their operators, and materials delivered on our own lorries, for houses, shops and roads.</p>
+      <a class="more" href="#shop">View the full shop <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rail" id="rail">
+      <a class="eq" href="#hire-quote" data-need="Excavator hire">
+        <span class="eq__img"><img src="assets/img/sl-excavator.webp" alt="Our excavator digging sand at the Nilaveli yard" loading="lazy"><video class="js-hover" src="assets/video/sl-excavator.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><i class="eq__play"><svg class="ic ic--sm"><use href="#i-play"/></svg></i></span>
+        <b>Excavator</b><small>With operator · Hour or day</small>
+        <span class="ok"><svg class="ic ic--sm"><use href="#i-check"/></svg> Available today</span>
+      </a>
+      <a class="eq" href="#hire-quote" data-need="JCB backhoe hire">
+        <span class="eq__img"><img src="assets/img/sl-jcb.webp" alt="Our JCB backhoe digging a foundation trench" loading="lazy"><video class="js-hover" src="assets/video/sl-jcb.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><i class="eq__play"><svg class="ic ic--sm"><use href="#i-play"/></svg></i></span>
+        <b>JCB backhoe</b><small>Clearing · Trenching · Loading</small>
+        <span class="ok"><svg class="ic ic--sm"><use href="#i-check"/></svg> Book ahead</span>
+      </a>
+      <a class="eq" href="#hire-quote" data-need="Tipper transport">
+        <span class="eq__img"><img src="assets/img/sl-tipper.webp" alt="Our tipper being loaded with sand at the yard" loading="lazy"><video class="js-hover" src="assets/video/sl-tipper.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><i class="eq__play"><svg class="ic ic--sm"><use href="#i-play"/></svg></i></span>
+        <b>Tippers</b><small>Sand · Metal · Soil · By the trip</small>
+        <span class="ok"><svg class="ic ic--sm"><use href="#i-check"/></svg> Daily runs</span>
+      </a>
+      <a class="eq" href="#shop">
+        <span class="eq__img"><img src="assets/img/cement-white.jpg" alt="Stacked cement bags" loading="lazy"></span>
+        <b>Materials</b><small>Cement · Steel · Blocks · Sand</small>
+        <span class="ok"><svg class="ic ic--sm"><use href="#i-check"/></svg> In stock</span>
+      </a>
+      <button class="rail__next" type="button" id="rail-next" aria-label="More"><svg class="ic"><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--half" style="--a:var(--bg);--b:var(--white)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path class="sep__line" d="M0 74 C480 74 960 -6 1440 -6"/><path d="M0 80 C480 80 960 0 1440 0 V80Z"/></svg></div>
+<!-- 3a. CONSTRUCTION SERVICES -->
+<section class="cq cq--svc" id="construction">
+  <div class="wrap">
+    <div class="cq__top">
+      <div class="cq__head">
+        <p class="eyebrow">Construction</p>
+        <h2 class="h2 h2--dark">Construction from<br><em>plan to handover</em></h2>
+        <p>One team for the land, the structure and the finish, with materials from our own yard.</p>
+      </div>
+      <ul class="cq__svc">
+        <li><span class="svc__ic"><svg class="ic"><use href="#i-home"/></svg></span><b>New houses</b><span>Foundation to roof, one team</span><em>01</em></li>
+        <li><span class="svc__ic"><svg class="ic"><use href="#i-hammer"/></svg></span><b>Extensions and repairs</b><span>Upper floors, rooms, renovation</span><em>02</em></li>
+        <li><span class="svc__ic"><svg class="ic"><use href="#i-building"/></svg></span><b>Shops and buildings</b><span>Commercial and rental units</span><em>03</em></li>
+        <li><span class="svc__ic"><svg class="ic"><use href="#i-road"/></svg></span><b>Land, roads and drains</b><span>Clearing, filling, culverts</span><em>04</em></li>
+      </ul>
+    </div>
+
+    <svg class="fwater" viewBox="0 0 1200 240" role="img" aria-label="Sun Enterprise"><defs><clipPath id="fwClip"><text x="600" y="170" text-anchor="middle">Sun Enterprise</text></clipPath><linearGradient id="fwY" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF2C2"/><stop offset=".25" stop-color="#F1D27A"/><stop offset=".55" stop-color="#D4A63A"/><stop offset="1" stop-color="#8A6420"/></linearGradient><linearGradient id="fwD" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98A2E"/><stop offset="1" stop-color="#5E4314"/></linearGradient><linearGradient id="fwG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs><text class="fw__ghost" x="600" y="170" text-anchor="middle">Sun Enterprise</text><g clip-path="url(#fwClip)"><g class="fw__level"><path class="fw__w fw__w--back" fill="url(#fwD)" d="M0 92 Q75 78 150 92 T300 92 Q375 78 450 92 T600 92 Q675 78 750 92 T900 92 Q975 78 1050 92 T1200 92 Q1275 78 1350 92 T1500 92 Q1575 78 1650 92 T1800 92 Q1875 78 1950 92 T2100 92 Q2175 78 2250 92 T2400 92 V260 H0Z"/><path class="fw__w" fill="url(#fwY)" d="M0 104 Q75 92 150 104 T300 104 Q375 92 450 104 T600 104 Q675 92 750 104 T900 104 Q975 92 1050 104 T1200 104 Q1275 92 1350 104 T1500 104 Q1575 92 1650 104 T1800 104 Q1875 92 1950 104 T2100 104 Q2175 92 2250 104 T2400 104 V260 H0Z"/><path class="fw__w fw__shine" d="M0 104 Q75 92 150 104 T300 104 Q375 92 450 104 T600 104 Q675 92 750 104 T900 104 Q975 92 1050 104 T1200 104 Q1275 92 1350 104 T1500 104 Q1575 92 1650 104 T1800 104 Q1875 92 1950 104 T2100 104 Q2175 92 2250 104 T2400 104"/></g><rect class="fw__glint" x="-260" y="0" width="180" height="240" fill="url(#fwG)" transform="skewX(-20)"/></g></svg>
+  </div>
+</section>
+<div class="sep sep--wave" style="--a:var(--white);--b:var(--ink)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><g class="sep__back sep__back--y"><path d="M0 30 C240 60 480 60 720 30 C960 0 1200 0 1440 30 C1680 60 1920 60 2160 30 C2400 0 2640 0 2880 30 V80 H0Z"/></g><g class="sep__front"><path d="M0 40 C240 6 480 6 720 40 C960 74 1200 74 1440 40 C1680 6 1920 6 2160 40 C2400 74 2640 74 2880 40 V80 H0Z"/></g></svg></div>
+<!-- 3b. ORDERING AND BUILD STEPS -->
+<section class="cq cq--portal">
+  <div class="wrap">
+    <div class="cq__lead cq__lead--light"><p class="eyebrow eyebrow--light">Order and track</p><h2 class="h2">Your materials and your build,<br><em>always in view</em></h2></div>
+    <div class="cq__row1">
+      <div class="portal">
+        <div class="portal__top">
+          <div>
+            <p class="eyebrow eyebrow--icon eyebrow--light"><svg class="ic ic--sm"><use href="#i-cart"/></svg> Online ordering</p>
+            <h3 class="h3 h3--light">Order materials, track deliveries, all in one place</h3>
+            <p>Fill a basket from our shop and send it on WhatsApp. We confirm the price, stock and delivery day.</p>
+          </div>
+          <a class="btn btn--outline btn--sm" href="#shop">Open the shop <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="laptop" aria-hidden="true">
+          <div class="laptop__screen">
+            <div class="dash">
+              <aside class="dash__side"><b>Sun<br>Orders</b><span class="on">Dashboard</span><span>My orders</span><span>Machines</span><span>Deliveries</span><span>Sites</span></aside>
+              <div class="dash__main">
+                <p class="dash__h">Order overview</p>
+                <div class="dash__kpis"><span><small>Open orders</small><b>4</b></span><span><small>Deliveries</small><b>6</b></span><span><small>On time</small><b>96%</b></span><span><small>Items</small><b>128</b></span></div>
+                <div class="dash__row">
+                  <div class="dash__chart"><small>Deliveries this month</small>
+                    <svg viewBox="0 0 200 70" preserveAspectRatio="none"><path d="M0 60 L20 52 L40 55 L60 40 L80 44 L100 30 L120 34 L140 22 L160 26 L180 14 L200 18 L200 70 L0 70Z" fill="#D9B24C" opacity=".35"/><path d="M0 60 L20 52 L40 55 L60 40 L80 44 L100 30 L120 34 L140 22 L160 26 L180 14 L200 18" fill="none" stroke="#A87F25" stroke-width="2"/></svg>
+                  </div>
+                  <div class="dash__list"><small>Current jobs</small>
+                    <p><span>Excavator, Kuchchaveli</span><em>Active</em></p>
+                    <p><span>Cement x 40, Uppuveli</span><em>Active</em></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop__base"></div>
+        </div>
+      </div>
+      <div class="track">
+        <div class="track__ph"><img src="assets/img/engineer-tablet.webp" alt="Our site engineer checking build progress on a tablet" loading="lazy"><span class="track__live"><i></i>Updated from site</span></div>
+        <h3><svg class="ic"><use href="#i-hat"/></svg> Your build, step by step</h3>
+        <p class="track__sub">What happens after you ask for a quote</p>
+        <ol>
+          <li class="is-done"><b>Site visit booked</b><span>We come to your land</span></li>
+          <li class="is-done"><b>Written estimate</b><span>Materials and labour, line by line</span></li>
+          <li class="is-now"><b>Foundation and structure</b><span>Our excavator, steel and crew</span></li>
+          <li><b>Roof and finishing</b><span>Roofing, wiring, plumbing, paint</span></li>
+          <li><b>Handover</b><span>You get the keys</span></li>
+        </ol>
+      </div>
+    </div>
+
+  </div>
+  <div class="bgw bgw--gold" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><g class="bgw__lvl"><path class="bgw__w bgw__w--3" d="M0 70 Q90 48 180 70 T360 70 Q450 48 540 70 T720 70 Q810 48 900 70 T1080 70 Q1170 48 1260 70 T1440 70 Q1530 48 1620 70 T1800 70 Q1890 48 1980 70 T2160 70 Q2250 48 2340 70 T2520 70 Q2610 48 2700 70 T2880 70 V200 H0Z"/><path class="bgw__w bgw__w--2" d="M0 105 Q90 87 180 105 T360 105 Q450 87 540 105 T720 105 Q810 87 900 105 T1080 105 Q1170 87 1260 105 T1440 105 Q1530 87 1620 105 T1800 105 Q1890 87 1980 105 T2160 105 Q2250 87 2340 105 T2520 105 Q2610 87 2700 105 T2880 105 V200 H0Z"/><path class="bgw__w bgw__w--1" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140 V200 H0Z"/><path class="bgw__shine" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140"/></g></svg></div>
+</section>
+<div class="sep sep--halfr" style="--a:var(--ink);--b:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path class="sep__line" d="M0 -6 C480 -6 960 74 1440 74"/><path d="M0 0 C480 0 960 80 1440 80 V80 H0Z"/></svg></div>
+<!-- 3c. PACKAGES -->
+<section class="cq cq--pkg" id="quote">
+  <div class="wrap">
+    <div class="cq__row2">
+      <div class="cq__intro">
+        <h3 class="h3">Choose how much<br><em>we take on</em></h3>
+        <p>Only materials, materials with our workers, or the whole build. We visit the land and send a written estimate before any work begins.</p>
+        <ol class="scale" aria-hidden="true"><li>Supply</li><li>Build</li><li>Finish</li></ol>
+      </div>
+      <div class="pkgs">
+        <article class="pkg" style="--lvl:1">
+          <div class="pkg__media"><video class="js-inview" src="assets/video/sl-tipper.mp4" poster="assets/img/sl-tipper.webp" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pkg__lvl">Package 1</span><span class="pkg__chip"><svg class="ic"><use href="#i-truck"/></svg></span></div>
+          <div class="pkg__body">
+            <h4>Materials to your site</h4><p>We supply and deliver. Your own builders do the work.</p>
+            <div class="meter"><i></i><i></i><i></i><small>We supply</small></div>
+            <ul><li>Cement, steel, blocks, sand and metal</li><li>Delivered on our own tippers</li><li>Price list before every load</li><li>Excavator and JCB if you need them</li></ul>
+            <button class="btn btn--outline-d btn--full" type="button" data-pkg="Materials to your site">Get a quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="pkg pkg--hot" style="--lvl:2">
+          <span class="pkg__tag">Most chosen</span>
+          <div class="pkg__media"><video class="js-inview" src="assets/video/sl-jcb.mp4" poster="assets/img/sl-jcb.webp" muted loop playsinline preload="none" aria-hidden="true"></video><span class="pkg__lvl">Package 2</span><span class="pkg__chip"><svg class="ic"><use href="#i-hat"/></svg></span></div>
+          <div class="pkg__body">
+            <h4>Workers and materials</h4><p>We supply the materials and our crew builds the structure.</p>
+            <div class="meter"><i></i><i></i><i></i><small>We supply and build</small></div>
+            <ul><li>Everything in package 1</li><li>Masons, steel fixers and helpers</li><li>A supervisor on site every day</li><li>Foundation dug with our excavator</li></ul>
+            <button class="btn btn--full" type="button" data-pkg="Workers and materials">Get a quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+          </div>
+        </article>
+        <article class="pkg" style="--lvl:3">
+          <div class="pkg__media"><img src="assets/img/team-house.webp" alt="Our engineer walking the owners through their new house before handover" loading="lazy"><span class="pkg__lvl">Package 3</span><span class="pkg__chip"><svg class="ic"><use href="#i-home"/></svg></span></div>
+          <div class="pkg__body">
+            <h4>Full build, keys in hand</h4><p>We do everything, from the first dig to the last coat of paint.</p>
+            <div class="meter"><i></i><i></i><i></i><small>We do it all</small></div>
+            <ul><li>Everything in package 2</li><li>Roofing, wiring and plumbing</li><li>Tiles, paint and finishing</li><li>One team, one estimate, one handover</li></ul>
+            <button class="btn btn--outline-d btn--full" type="button" data-pkg="Full build, keys in hand">Get a quote <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </div>
+  <div class="bgw bgw--lines" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><g class="bgw__lvl"><path class="bgw__w bgw__w--3" d="M0 70 Q90 48 180 70 T360 70 Q450 48 540 70 T720 70 Q810 48 900 70 T1080 70 Q1170 48 1260 70 T1440 70 Q1530 48 1620 70 T1800 70 Q1890 48 1980 70 T2160 70 Q2250 48 2340 70 T2520 70 Q2610 48 2700 70 T2880 70 V200 H0Z"/><path class="bgw__w bgw__w--2" d="M0 105 Q90 87 180 105 T360 105 Q450 87 540 105 T720 105 Q810 87 900 105 T1080 105 Q1170 87 1260 105 T1440 105 Q1530 87 1620 105 T1800 105 Q1890 87 1980 105 T2160 105 Q2250 87 2340 105 T2520 105 Q2610 87 2700 105 T2880 105 V200 H0Z"/><path class="bgw__w bgw__w--1" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140 V200 H0Z"/><path class="bgw__shine" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140"/></g></svg></div>
+</section>
+<div class="sep sep--bowl" style="--a:var(--bg);--b:#1A1C21" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 0 Q720 160 1440 0 V80 H0Z"/></svg></div>
+<!-- 3d. AREA AND SITE VISIT -->
+<section class="cq cq--visit" id="visit">
+  <div class="wrap">
+    <div class="cq__lead"><p class="eyebrow eyebrow--ink">Site visit</p><h2 class="h2 h2--dark">We come to your land<br><em>and plan it with you</em></h2></div>
+    <div class="cq__row3">
+      <div class="reach">
+        <div class="reach__txt">
+          <h3 class="h3 h3--light">Where we build<br><em>and deliver</em></h3>
+          <p>Our crew, machines and tippers work along the coast from our yard in Nilaveli.</p>
+          <ul class="reach__list"><li><button type="button" data-place="nilaveli" data-km="0" data-min="0" aria-pressed="true"><b>Nilaveli</b><span class="reach__dir">Our yard</span><span class="reach__km">0 km</span></button></li><li><button type="button" data-place="kuchchaveli" data-km="18" data-min="25"><b>Kuchchaveli</b><span class="reach__dir">North</span><span class="reach__km">18 km</span></button></li><li><button type="button" data-place="pulmoddai" data-km="40" data-min="50"><b>Pulmoddai</b><span class="reach__dir">North</span><span class="reach__km">40 km</span></button></li><li><button type="button" data-place="uppuveli" data-km="11" data-min="15"><b>Uppuveli</b><span class="reach__dir">South</span><span class="reach__km">11 km</span></button></li><li><button type="button" data-place="trincomalee" data-km="16" data-min="25"><b>Trincomalee</b><span class="reach__dir">South</span><span class="reach__km">16 km</span></button></li></ul>
+        </div>
+        <svg class="reach__map" viewBox="0 0 260 340" role="img" aria-label="Sketch of the coast from Pulmoddai to Trincomalee with our yard in Nilaveli">
+          <defs><pattern id="sea" width="16" height="10" patternUnits="userSpaceOnUse"><path d="M0 5q4-4 8 0t8 0" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1.2"/></pattern></defs>
+          <rect x="0" y="0" width="260" height="340" fill="url(#sea)"/>
+          <path class="reach__land" d="M0 0H120C128 40 140 70 146 110 152 150 160 175 170 205 180 240 168 262 182 290 190 310 176 326 186 340H0Z"/>
+          <path class="reach__coast" d="M120 0C128 40 140 70 146 110 152 150 160 175 170 205 180 240 168 262 182 290 190 310 176 326 186 340"/>
+          <text class="reach__sea" x="222" y="180" text-anchor="middle" transform="rotate(90 222 180)">BAY OF BENGAL</text><g class="reach__compass" transform="translate(30 300)"><circle r="16"/><path d="M0 -11 L5 4 L0 1 L-5 4Z"/><text y="-20" text-anchor="middle">N</text></g><g class="reach__routes">
+            <path data-route="pulmoddai" d="M156 170C148 120 140 80 128 34"/><path data-route="kuchchaveli" d="M156 170C150 140 146 120 142 96"/><path data-route="uppuveli" d="M156 170C166 200 172 222 172 246"/><path data-route="trincomalee" d="M156 170C168 220 176 270 176 300"/>
+          </g>
+          <g class="reach__pins">
+            <g data-pin="pulmoddai" style="--d:.2s"><circle cx="128" cy="34" r="5"/><text x="114" y="38" text-anchor="end">Pulmoddai</text></g>
+            <g data-pin="kuchchaveli" style="--d:.4s"><circle cx="142" cy="96" r="5"/><text x="128" y="100" text-anchor="end">Kuchchaveli</text></g>
+            <g data-pin="uppuveli" style="--d:.6s"><circle cx="172" cy="246" r="5"/><text x="158" y="250" text-anchor="end">Uppuveli</text></g>
+            <g data-pin="trincomalee" style="--d:.8s"><circle cx="176" cy="300" r="5"/><text x="162" y="304" text-anchor="end">Trincomalee</text></g>
+          </g>
+          <g class="reach__home" data-pin="nilaveli"><circle class="reach__ping" cx="156" cy="170" r="10"/><circle cx="156" cy="170" r="8"/><text x="140" y="174" text-anchor="end">Nilaveli · Our yard</text></g>
+        </svg>
+        <p class="reach__info" id="reach-info" aria-live="polite"><b>Nilaveli</b><span>Our yard, Gopalapuram</span></p>
+      </div>
+      <form class="visit" id="cform" novalidate>
+        <h3><svg class="ic"><use href="#i-cal"/></svg> Book a site visit</h3>
+        <p>Tell us about the build. We reply on WhatsApp with a visit time.</p>
+        <div class="visit__grid">
+          <label class="f"><span>Your name</span><input name="name" autocomplete="name" required aria-describedby="c-err"></label>
+          <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel"></label>
+          <label class="f"><span>What you are building</span><select name="type" id="c-type"><option>New house</option><option>Extension or upper floor</option><option>Shop or building</option><option>Renovation</option><option>Land, road or drain work</option></select></label>
+          <label class="f"><span>Package</span><select name="pkg" id="c-pkg"><option>Workers and materials</option><option>Materials to your site</option><option>Full build, keys in hand</option><option>Not sure yet</option></select></label>
+          <label class="f f--wide"><span>Land location</span><input name="where" placeholder="Village or town" autocomplete="off"></label>
+        </div>
+        <p class="err" id="c-err" hidden>Write your name so we know who to reply to.</p>
+        <button class="btn" type="submit">Request site visit <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+      </form>
+    </div>
+  </div>
+  <div class="bgw bgw--glass" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><g class="bgw__lvl"><path class="bgw__w bgw__w--3" d="M0 70 Q90 48 180 70 T360 70 Q450 48 540 70 T720 70 Q810 48 900 70 T1080 70 Q1170 48 1260 70 T1440 70 Q1530 48 1620 70 T1800 70 Q1890 48 1980 70 T2160 70 Q2250 48 2340 70 T2520 70 Q2610 48 2700 70 T2880 70 V200 H0Z"/><path class="bgw__w bgw__w--2" d="M0 105 Q90 87 180 105 T360 105 Q450 87 540 105 T720 105 Q810 87 900 105 T1080 105 Q1170 87 1260 105 T1440 105 Q1530 87 1620 105 T1800 105 Q1890 87 1980 105 T2160 105 Q2250 87 2340 105 T2520 105 Q2610 87 2700 105 T2880 105 V200 H0Z"/><path class="bgw__w bgw__w--1" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140 V200 H0Z"/><path class="bgw__shine" d="M0 140 Q90 126 180 140 T360 140 Q450 126 540 140 T720 140 Q810 126 900 140 T1080 140 Q1170 126 1260 140 T1440 140 Q1530 126 1620 140 T1800 140 Q1890 126 1980 140 T2160 140 Q2250 126 2340 140 T2520 140 Q2610 126 2700 140 T2880 140"/></g></svg></div>
+</section>
+
+<div class="sep sep--wave" style="--a:#0E0F12;--b:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><g class="sep__back"><path d="M0 30 C240 60 480 60 720 30 C960 0 1200 0 1440 30 C1680 60 1920 60 2160 30 C2400 0 2640 0 2880 30 V80 H0Z"/></g><g class="sep__front"><path d="M0 40 C240 6 480 6 720 40 C960 74 1200 74 1440 40 C1680 6 1920 6 2160 40 C2400 74 2640 74 2880 40 V80 H0Z"/></g></svg></div>
+<!-- 4. BUILT FOR -->
+<section class="builds" id="builds">
+  <div class="wrap builds__in">
+    <div class="builds__lead">
+      <h2 class="h2 h2--dark slash">Built for<br>every build</h2>
+      <p>Machines, materials and crews for every kind of job around Nilaveli and Trincomalee.</p>
+    </div>
+    <div class="slants">
+      <figure class="slant"><img src="assets/img/house.jpg" alt="House extension under construction" loading="lazy"><figcaption><svg class="ic"><use href="#i-home"/></svg>Houses and<br>extensions</figcaption></figure>
+      <figure class="slant"><img src="assets/img/build-coast.webp" alt="Concrete frame building by the coast with a crane and our excavator" loading="lazy"><figcaption><svg class="ic"><use href="#i-building"/></svg>Shops and<br>buildings</figcaption></figure>
+      <figure class="slant"><img src="assets/img/engineer-plan.webp" alt="Site engineer with the drawings in front of a concrete frame under construction" loading="lazy"><figcaption><svg class="ic"><use href="#i-hat"/></svg>Structure<br>and steel</figcaption></figure>
+      <figure class="slant"><img src="assets/img/site.jpg" alt="Building site with opened ground" loading="lazy"><figcaption><svg class="ic"><use href="#i-road"/></svg>Land and<br>drains</figcaption></figure>
+      <figure class="slant"><img src="assets/img/tipper-tata.png" alt="Loaded tipper on a village road" loading="lazy"><figcaption><svg class="ic"><use href="#i-truck"/></svg>Haulage and<br>delivery</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--bowl" style="--a:var(--bg);--b:var(--white)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 0 Q720 160 1440 0 V80 H0Z"/></svg></div>
+<!-- 5. HOW IT WORKS -->
+<section class="process" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">How it works</p>
+      <h2 class="h2 h2--dark">From first call<br><em>to handover</em></h2>
+    </div>
+    <ol class="process__grid">
+      <li><span class="num">01</span><svg class="ic ic--lg"><use href="#i-phone"/></svg><h3>Call or WhatsApp</h3><p>Tell us what you are building or the list you need.</p></li>
+      <li><span class="num">02</span><svg class="ic ic--lg"><use href="#i-doc"/></svg><h3>Get a written quote</h3><p>We visit the site if needed and send a clear price.</p></li>
+      <li><span class="num">03</span><svg class="ic ic--lg"><use href="#i-truck"/></svg><h3>We deliver and dig</h3><p>Our lorries bring the materials, our machines open the ground.</p></li>
+      <li><span class="num">04</span><svg class="ic ic--lg"><use href="#i-hat"/></svg><h3>Build and hand over</h3><p>Walls, roof, plumbing, wiring and paint, then the keys.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="sep sep--wave" style="--a:var(--white);--b:var(--ink)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><g class="sep__back sep__back--y"><path d="M0 30 C240 60 480 60 720 30 C960 0 1200 0 1440 30 C1680 60 1920 60 2160 30 C2400 0 2640 0 2880 30 V80 H0Z"/></g><g class="sep__front"><path d="M0 40 C240 6 480 6 720 40 C960 74 1200 74 1440 40 C1680 6 1920 6 2160 40 C2400 74 2640 74 2880 40 V80 H0Z"/></g></svg></div>
+<!-- 6. SHOP -->
+<section class="shop" id="shop">
+  <div class="wrap">
+    <div class="sec-head sec-head--row">
+      <div>
+        <p class="eyebrow eyebrow--light">Hardware shop</p>
+        <h2 class="h2">Add what you need.<br><em>We confirm price and stock.</em></h2>
+      </div>
+      <label class="search"><svg class="ic ic--sm"><use href="#i-search"/></svg><span class="vh">Search the shop</span><input id="shop-q" type="search" placeholder="Search cement, PVC pipe, drill..." autocomplete="off"></label>
+    </div>
+    <div class="cats" id="cats" role="tablist" aria-label="Categories"></div>
+    <div class="shop__grid">
+      <div class="shop__main">
+        <div class="shop__photo is-product"><img id="cat-photo" src="assets/img/sanstha.png" alt="INSEE Sanstha cement 50 kg bag"></div>
+        <div class="shop__list" id="panel" role="tabpanel" aria-live="polite"></div>
+      </div>
+      <aside class="basket" aria-labelledby="basket-h">
+        <div class="basket__head"><h3 id="basket-h">Your basket</h3><span class="basket__tag"><svg class="ic ic--sm"><use href="#i-wa"/></svg>Order on WhatsApp</span></div>
+        <ul class="basket__list" id="basket-list"></ul>
+        <div class="basket__foot"><label class="f"><span>Your name</span><input id="basket-name" autocomplete="name" placeholder="So we know who to reply to"></label>
+        <button class="btn btn--full" type="button" id="basket-send" disabled><svg class="ic ic--sm"><use href="#i-wa"/></svg> Send order on WhatsApp</button>
+        <button class="clear" type="button" id="basket-clear" hidden>Clear basket</button>
+        <p class="fine">We reply with the price, stock and a delivery time.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--halfr" style="--a:var(--ink);--b:var(--white)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path class="sep__line" d="M0 -6 C480 -6 960 74 1440 74"/><path d="M0 0 C480 0 960 80 1440 80 V80 H0Z"/></svg></div>
+<!-- 8. FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap faq__in">
+    <div>
+      <p class="eyebrow">Questions</p>
+      <h2 class="h2 h2--dark">Quick<br><em>answers</em></h2>
+      <p>Not here? Message us and we answer the same working day.</p>
+      <div class="askcard">
+        <svg class="askcard__wave" viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true"><path class="aw aw--1" d="M0 90 C60 40 120 130 200 85 S330 40 400 90 V160 H0Z"/><path class="aw aw--2" d="M0 115 C70 80 130 150 210 110 S340 80 400 115 V160 H0Z"/></svg>
+        <span class="askcard__chip"><svg class="ic"><use href="#i-wa"/></svg></span>
+        <h3>Still a question?</h3>
+        <p>Send it on WhatsApp. We reply the same working day.</p>
+        <a class="btn askcard__btn" href="https://wa.me/94750683828?text=Hello%20Sun%20Enterprise%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Ask on WhatsApp <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="faq__list">
+      <details open><summary>How do I order materials?</summary><p>Fill a basket in the shop and send it on WhatsApp. We reply with the price, stock and a delivery time.</p></details>
+      <details><summary>Do you deliver to my site?</summary><p>Yes, on our own tippers and lorries. Tell us where the site is and we confirm the cost first.</p></details>
+      <details><summary>Does a machine come with an operator?</summary><p>Yes. The excavator and JCB come with our operator, the tippers with our driver.</p></details>
+      <details><summary>Can you build the whole house?</summary><p>Yes. We visit, send a written estimate, then build from the foundation to the keys.</p></details>
+      <details><summary>When is the yard open?</summary><p>Monday to Saturday 8:30 AM to 5:00 PM, Sunday 8:30 AM to 12:00 PM.</p></details>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--wave" style="--a:var(--white);--b:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><g class="sep__back"><path d="M0 30 C240 60 480 60 720 30 C960 0 1200 0 1440 30 C1680 60 1920 60 2160 30 C2400 0 2640 0 2880 30 V80 H0Z"/></g><g class="sep__front"><path d="M0 40 C240 6 480 6 720 40 C960 74 1200 74 1440 40 C1680 6 1920 6 2160 40 C2400 74 2640 74 2880 40 V80 H0Z"/></g></svg></div>
+<!-- 9. HARDWARE PRODUCTS -->
+<section class="hw" id="hardware">
+  <div class="wrap hw__in">
+    <div class="hw__lead">
+      <p class="eyebrow">Hardware store</p>
+      <h2 class="h2 h2--dark">Hardware for<br>every job</h2>
+      <p>Cement to the last roofing screw, on our shelves in Nilaveli. Add to your basket and we confirm price and stock on WhatsApp.</p>
+      <div class="hw__film">
+        <video class="js-inview" src="assets/video/sl-tipper.mp4" poster="assets/img/sl-tipper.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <span><svg class="ic ic--sm"><use href="#i-truck"/></svg> Delivered on our own tippers</span>
+      </div>
+      <div class="hw__nav">
+        <button class="rbtn" type="button" id="hw-prev" aria-label="Previous products"><svg class="ic"><use href="#i-left"/></svg></button>
+        <button class="rbtn" type="button" id="hw-next" aria-label="Next products"><svg class="ic"><use href="#i-right"/></svg></button>
+        <a class="more" href="#shop">All 54 items <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+    <div class="hw__rail" id="hw-rail">
+      <article class="pc pc--brand"><span class="pc__img pc__img--product"><img src="assets/img/sanstha.png" alt="INSEE Sanstha cement 50 kg bag" loading="lazy"><i>Cement</i><em class="pc__brand">INSEE</em></span><b>INSEE Sanstha cement</b><small>50 kg bag · For concrete and plaster</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="INSEE Sanstha cement, 50 kg bag" aria-label="Add INSEE Sanstha cement to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc pc--brand"><span class="pc__img"><img src="assets/img/lanwa.png" alt="Lanwa RB 500 steel reinforcement bar" loading="lazy"><i>Steel</i><em class="pc__brand">Lanwa</em></span><b>Lanwa steel bars</b><small>RB 500 · 10 to 25 mm · Cut to length</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Lanwa steel bars, 10 to 25 mm" aria-label="Add Lanwa steel bars to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc"><span class="pc__img"><img src="assets/img/blocks.jpg" alt="Grey cement blocks on a pallet" loading="lazy"><i>Masonry</i></span><b>Cement blocks</b><small>4 and 6 inch · By the hundred</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Cement blocks, 4 and 6 inch" aria-label="Add Cement blocks to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc pc--brand"><span class="pc__img pc__img--product"><img src="assets/img/supermet.jpg" alt="Supermet Hi-ten roofing sheet" loading="lazy"><i>Roofing</i><em class="pc__brand">Supermet</em></span><b>Supermet roofing sheets</b><small>Hi-ten profile · Any length</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Supermet roofing sheets" aria-label="Add Supermet roofing sheets to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc"><span class="pc__img"><img src="assets/img/pipes.jpg" alt="Stacked PVC pipes" loading="lazy"><i>Plumbing</i></span><b>PVC pipes</b><small>½ to 6 inch · Fittings too</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="PVC pipe, ½ to 6 inch" aria-label="Add PVC pipes to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc pc--brand"><span class="pc__img pc__img--product"><img src="assets/img/multilac.png" alt="Multilac Platinum paint bucket" loading="lazy"><i>Paint</i><em class="pc__brand">Multilac</em></span><b>Multilac paint</b><small>Platinum range · Mixed to colour</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Multilac paint, Platinum range" aria-label="Add Multilac paint to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc"><span class="pc__img"><img src="assets/img/drill.jpg" alt="Cordless power drills" loading="lazy"><i>Tools</i></span><b>Drills and grinders</b><small>Corded and cordless</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Drills and grinders" aria-label="Add Drills and grinders to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+      <article class="pc pc--brand"><span class="pc__img pc__img--product"><img src="assets/img/lankatiles.jpg" alt="Lanka Tiles porcelain floor tile" loading="lazy"><i>Tiles</i><em class="pc__brand">Lanka Tiles</em></span><b>Lanka Tiles floor tiles</b><small>Porcelain and ceramic</small><div class="pc__row"><span class="ok"><i class="dot"></i> In stock</span><button class="pc__add" type="button" data-inc="Lanka Tiles floor tiles" aria-label="Add Lanka Tiles floor tiles to basket"><svg class="ic ic--sm"><use href="#i-cart"/></svg>Add</button></div></article>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--bowl" style="--a:var(--bg);--b:var(--white)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path d="M0 0 Q720 160 1440 0 V80 H0Z"/></svg></div>
+<!-- 10. UPDATES STRIP -->
+<section class="updates">
+  <form class="wrap updates__in" id="upform">
+    <svg class="ic ic--lg"><use href="#i-mail"/></svg>
+    <div class="updates__txt"><h2>Get stock updates and machine availability</h2><p>Hear first when cement, steel and machines are free, straight on WhatsApp.</p></div>
+    <label class="vh" for="up-name">Your name</label>
+    <input id="up-name" placeholder="Your name" autocomplete="name">
+    <button class="btn" type="submit">Join updates <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+  </form>
+</section>
+
+<div class="sep sep--half" style="--a:var(--white);--b:var(--bg)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path class="sep__line" d="M0 74 C480 74 960 -6 1440 -6"/><path d="M0 80 C480 80 960 0 1440 0 V80Z"/></svg></div>
+<!-- 11. VEHICLE AND MACHINE HIRE QUOTE -->
+<section class="vq" id="hire-quote">
+  <div class="wrap">
+    <div class="vq__panel">
+      <div class="vq__side">
+        <video class="js-inview" src="assets/video/sl-jcb.mp4" poster="assets/img/sl-jcb.webp" muted loop playsinline preload="none" aria-hidden="true"></video>
+        <div class="vq__copy">
+          <p class="eyebrow eyebrow--light">Machine and tipper hire</p>
+          <h2 class="h2">Hire a machine<br><em>for your site</em></h2>
+          <p>Every machine comes with our own operator or driver. Pick one, tell us how long, and the request opens in WhatsApp.</p>
+          <ul class="vq__facts"><li><svg class="ic"><use href="#i-shield"/></svg>Operator included</li><li><svg class="ic"><use href="#i-clock"/></svg>Hour, day or week</li><li><svg class="ic"><use href="#i-pin"/></svg>Nilaveli and around</li></ul>
+        </div>
+      </div>
+      <form class="vq__form" id="qform" novalidate>
+        <p class="eyebrow eyebrow--icon"><svg class="ic ic--sm"><use href="#i-doc"/></svg> Hire quote</p>
+        <h3 class="h3">What do you need?</h3>
+        <ol class="steps" aria-hidden="true">
+          <li class="is-on"><b>1</b><span>Machine</span></li><li><b>2</b><span>Duration</span></li><li><b>3</b><span>Location</span></li><li><b>4</b><span>Send</span></li>
+        </ol>
+        <div class="mpick" role="radiogroup" aria-label="Machine">
+          <label><input type="radio" name="need" value="Excavator hire" checked><span><img src="assets/img/sl-excavator.webp" alt="" loading="lazy"><b>Excavator</b></span></label>
+          <label><input type="radio" name="need" value="JCB backhoe hire"><span><img src="assets/img/sl-jcb.webp" alt="" loading="lazy"><b>JCB backhoe</b></span></label>
+          <label><input type="radio" name="need" value="Tipper transport"><span><img src="assets/img/tipper.png" alt="" loading="lazy"><b>Tipper</b></span></label>
+        </div>
+        <div class="vq__grid">
+          <label class="f"><span>How long</span>
+            <select name="duration"><option>A few hours</option><option>One day</option><option>One week</option><option>Two weeks or more</option><option>Whole project</option></select></label>
+          <label class="f"><span>Site location</span>
+            <span class="f__icon"><svg class="ic ic--sm"><use href="#i-pin"/></svg><input name="where" placeholder="Village or town" autocomplete="off"></span></label>
+          <label class="f vq__wide"><span>Your name</span><input name="name" autocomplete="name" required aria-describedby="q-err"></label>
+        </div>
+        <p class="err" id="q-err" hidden>Write your name so we know who to reply to.</p>
+        <button class="btn btn--full" type="submit"><svg class="ic ic--sm"><use href="#i-wa"/></svg> Send hire request</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<div class="sep sep--wave" style="--a:var(--bg);--b:var(--ink)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><g class="sep__back sep__back--y"><path d="M0 30 C240 60 480 60 720 30 C960 0 1200 0 1440 30 C1680 60 1920 60 2160 30 C2400 0 2640 0 2880 30 V80 H0Z"/></g><g class="sep__front"><path d="M0 40 C240 6 480 6 720 40 C960 74 1200 74 1440 40 C1680 6 1920 6 2160 40 C2400 74 2640 74 2880 40 V80 H0Z"/></g></svg></div>
+<!-- 11b. BUSINESS CARD -->
+<section class="vcard" id="card">
+  <div class="wrap vcard__in">
+    <div class="vcard__txt">
+      <p class="eyebrow eyebrow--light">Business card</p>
+      <h2 class="h2">Talk to the owner<br><em>directly</em></h2>
+      <div class="vcard__who">
+        <img src="assets/img/logo-se.png" alt="" width="64" height="64">
+        <div><b>Nimalatheepan</b><span>Contractor and material supplier</span></div>
+      </div>
+      <ul class="vcard__list">
+        <li><svg class="ic"><use href="#i-pin"/></svg><span>Main Road, Gopalapuram,<br>Nilaveli, Trincomalee</span></li>
+        <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+94756422450">+94 75 642 2450</a></li>
+        <li><svg class="ic"><use href="#i-phone"/></svg><a href="tel:+94781440789">+94 78 144 0789</a></li>
+        <li><svg class="ic"><use href="#i-mail"/></svg><a href="mailto:nimalatheepan398@gmail.com">nimalatheepan398@gmail.com</a></li>
+      </ul>
+      <div class="vcard__btns">
+        <a class="btn" href="assets/sun-enterprises.vcf" download="Sun-Enterprises-Nimalatheepan.vcf"><svg class="ic ic--sm"><use href="#i-doc"/></svg> Save contact</a>
+        <a class="btn btn--ghost" href="https://wa.me/94756422450" target="_blank" rel="noopener"><svg class="ic ic--sm"><use href="#i-wa"/></svg> WhatsApp</a>
+      </div>
+    </div>
+    <button class="flip" type="button" id="flip" aria-label="Business card. Press to turn it over.">
+      <span class="flip__in">
+        <img class="flip__face flip__f" src="assets/img/card-front.jpg" alt="Front of the Sun Enterprise business card with the SE crown logo">
+        <img class="flip__face flip__b" src="assets/img/card-back.jpg" alt="Back of the card: Nimalatheepan, contractor and material supplier, Main Road, Gopalapuram, Nilaveli">
+      </span>
+      <span class="flip__hint"><svg class="ic ic--sm"><use href="#i-right"/></svg> Tap to flip</span>
+    </button>
+  </div>
+</section>
+<div class="sep sep--half" style="--a:var(--ink);--b:var(--ink)" aria-hidden="true"><svg viewBox="0 0 1440 80" preserveAspectRatio="none"><path class="sep__line" d="M0 74 C480 74 960 -6 1440 -6"/><path d="M0 80 C480 80 960 0 1440 0 V80Z"/></svg></div>
+
+<!-- 12. ENQUIRY BAND -->
+<section class="partner" id="enquiry">
+  <div class="partner__left">
+    <img class="partner__vid partner__img" src="assets/img/engineer-night.webp" alt="" loading="lazy">
+    <div class="partner__copy">
+      <p class="eyebrow">Why Sun Enterprise</p>
+      <h2 class="h2">More than a yard.<br><em>A build partner.</em></h2>
+      <ul class="partner__icons">
+        <li><svg class="ic ic--lg"><use href="#i-shield"/></svg><span>Reliable,<br>well-kept machines</span></li>
+        <li><svg class="ic ic--lg"><use href="#i-cal"/></svg><span>Flexible<br>hire periods</span></li>
+        <li><svg class="ic ic--lg"><use href="#i-head"/></svg><span>One person<br>to call</span></li>
+        <li><svg class="ic ic--lg"><use href="#i-hat"/></svg><span>Safety gear<br>on every site</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="partner__right">
+    <div class="partner__cta">
+      <h2 class="h3 h3--italic">Have a job or a question?</h2>
+      <p>Construction, materials or a machine. Send an enquiry and our team replies the same working day.</p>
+      <button class="btn btn--dark" type="button" data-enq><svg class="ic ic--sm"><use href="#i-cal"/></svg> Book an enquiry <svg class="ic ic--sm"><use href="#i-arrow"/></svg></button>
+      <a class="partner__tel" href="tel:+94750683828"><svg class="ic"><use href="#i-phone"/></svg><span><small>Talk to our team</small><b>+94 75 068 3828</b></span></a>
+    </div>
+    <img class="partner__img" src="assets/img/tipper-tata.png" alt="Our blue tipper truck at a building site" loading="lazy">
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="sea ffx" aria-hidden="true"><svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="ffR" x1="0" x2="1"><stop offset="0" stop-color="#1f5fd0" stop-opacity="0"/><stop offset=".5" stop-color="#3d9bff" stop-opacity=".9"/><stop offset="1" stop-color="#F1D78A" stop-opacity=".35"/></linearGradient><linearGradient id="ffH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4aa3ff" stop-opacity=".22"/><stop offset="1" stop-color="#0a2a7a" stop-opacity=".02"/></linearGradient><filter id="ffB"><feGaussianBlur stdDeviation="10"/></filter><radialGradient id="ffO"><stop offset="0" stop-color="#5ab4ff" stop-opacity=".45"/><stop offset="1" stop-color="#5ab4ff" stop-opacity="0"/></radialGradient><radialGradient id="ffOg"><stop offset="0" stop-color="#F1D78A" stop-opacity=".28"/><stop offset="1" stop-color="#F1D78A" stop-opacity="0"/></radialGradient></defs><g class="ffx__h1"><path d="M-160 520C120 400 340 660 660 530S1120 380 1600 510V900H-160Z" fill="url(#ffH)" stroke="rgba(130,200,255,.32)"/></g><g class="ffx__h2"><path d="M-160 640C180 560 430 770 740 650S1200 540 1600 640V900H-160Z" fill="url(#ffH)" stroke="rgba(130,200,255,.24)"/></g><g class="ffx__r" fill="none"><path d="M-100 250C180 140 430 370 720 260S1160 120 1540 240" stroke="url(#ffR)" stroke-width="16" filter="url(#ffB)" opacity=".7"/><path d="M-100 250C180 140 430 370 720 260S1160 120 1540 240" stroke="url(#ffR)" stroke-width="1.8"/></g><circle class="ffx__o1" cx="1200" cy="150" r="170" fill="url(#ffO)"/><circle class="ffx__o2" cx="200" cy="780" r="200" fill="url(#ffOg)"/></svg></div>
+  <div class="wrap foot__tiles">
+    <a class="ftile ftile--phones" href="tel:+94750683828"><svg class="ic ic--lg"><use href="#i-phone"/></svg><span><small>Call the yard</small><b>+94 75 068 3828</b><em class="ftile__alt"><span>+94 75 642 2450</span><span>+94 78 144 0789</span></em></span><svg class="ic ftile__go"><use href="#i-arrow"/></svg></a>
+    <a class="ftile" href="https://wa.me/94750683828" target="_blank" rel="noopener"><svg class="ic ic--lg"><use href="#i-wa"/></svg><span><small>Order or ask on</small><b>WhatsApp</b></span><svg class="ic ftile__go"><use href="#i-arrow"/></svg></a>
+    <a class="ftile" href="https://www.google.com/maps/search/?api=1&amp;query=Sun+Enterprise+Nilaveli" target="_blank" rel="noopener"><svg class="ic ic--lg"><use href="#i-pin"/></svg><span><small>Visit us</small><b>Main Road, Gopalapuram, Nilaveli</b></span><svg class="ic ftile__go"><use href="#i-arrow"/></svg></a>
+  </div>
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <a class="logo logo--light" href="#top"><img class="logo__img" src="assets/img/logo-se.png" alt="" width="46" height="46"><span class="logo__text"><b>Sun <em>Enterprise</em></b><small>Construction · Materials · Hire</small></span></a>
+      <p>Construction, building materials, hardware and machine hire from one yard in Nilaveli.</p>
+      <p class="open open--foot" id="open-foot"><i></i><b>Mon–Sat</b> 8:30 AM – 5:00 PM</p>
+    </div>
+    <div><h3>Services</h3><ul><li><a href="#quote">House construction</a></li><li><a href="#hardware">Building materials</a></li><li><a href="#shop">Hardware shop</a></li><li><a href="#catalog">Machine hire</a></li><li><a href="#hire-quote">Tipper transport</a></li></ul></div>
+    <div><h3>Company</h3><ul><li><a href="#builds">Projects</a></li><li><a href="#process">How it works</a></li><li><a href="#faq">Questions</a></li><li><a href="#quote">Construction quote</a></li><li><a href="#hire-quote">Hire quote</a></li></ul></div>
+    <div><h3>Opening hours</h3>
+      <dl class="hours"><div><dt>Monday – Saturday</dt><dd>8:30 AM – 5:00 PM</dd></div><div><dt>Sunday</dt><dd>8:30 AM – 12:00 PM</dd></div></dl>
+      <p class="foot__line"><svg class="ic ic--sm"><use href="#i-pin"/></svg>Main Road, Gopalapuram, Nilaveli, Trincomalee</p>
+    </div>
+    <div><h3>Areas we serve</h3><ul class="chips"><li>Nilaveli</li><li>Kuchchaveli</li><li>Uppuveli</li><li>Trincomalee</li><li>Pulmoddai</li></ul></div>
+  </div>
+  <div class="foot__sign" aria-hidden="true">
+    <svg class="foot__waves" viewBox="0 0 1440 240" preserveAspectRatio="none"><defs><linearGradient id="gwA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><linearGradient id="gwB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1D78A" stop-opacity=".22"/><stop offset="1" stop-color="#F1D78A" stop-opacity="0"/></linearGradient><linearGradient id="gwC" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9FB4C8" stop-opacity=".16"/><stop offset="1" stop-color="#9FB4C8" stop-opacity="0"/></linearGradient></defs><g class="gw gw--1"><path fill="url(#gwC)" d="M0 70 C120 36 240 104 360 70 C480 36 600 104 720 70 C840 36 960 104 1080 70 C1200 36 1320 104 1440 70 C1560 36 1680 104 1800 70 C1920 36 2040 104 2160 70 C2280 36 2400 104 2520 70 C2640 36 2760 104 2880 70 V240 H0Z"/><path class="gw__edge" d="M0 70 C120 36 240 104 360 70 C480 36 600 104 720 70 C840 36 960 104 1080 70 C1200 36 1320 104 1440 70 C1560 36 1680 104 1800 70 C1920 36 2040 104 2160 70 C2280 36 2400 104 2520 70 C2640 36 2760 104 2880 70"/></g><g class="gw gw--2"><path fill="url(#gwB)" d="M0 105 C120 77 240 133 360 105 C480 77 600 133 720 105 C840 77 960 133 1080 105 C1200 77 1320 133 1440 105 C1560 77 1680 133 1800 105 C1920 77 2040 133 2160 105 C2280 77 2400 133 2520 105 C2640 77 2760 133 2880 105 V240 H0Z"/><path class="gw__edge" d="M0 105 C120 77 240 133 360 105 C480 77 600 133 720 105 C840 77 960 133 1080 105 C1200 77 1320 133 1440 105 C1560 77 1680 133 1800 105 C1920 77 2040 133 2160 105 C2280 77 2400 133 2520 105 C2640 77 2760 133 2880 105"/></g><g class="gw gw--3"><path fill="url(#gwA)" d="M0 140 C120 118 240 162 360 140 C480 118 600 162 720 140 C840 118 960 162 1080 140 C1200 118 1320 162 1440 140 C1560 118 1680 162 1800 140 C1920 118 2040 162 2160 140 C2280 118 2400 162 2520 140 C2640 118 2760 162 2880 140 V240 H0Z"/><path class="gw__edge" d="M0 140 C120 118 240 162 360 140 C480 118 600 162 720 140 C840 118 960 162 1080 140 C1200 118 1320 162 1440 140 C1560 118 1680 162 1800 140 C1920 118 2040 162 2160 140 C2280 118 2400 162 2520 140 C2640 118 2760 162 2880 140"/></g></svg>
+    <svg class="fwater fwater--foot" viewBox="0 0 1200 240"><defs><linearGradient id="fwYf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF2C2"/><stop offset=".25" stop-color="#F1D27A"/><stop offset=".55" stop-color="#D4A63A"/><stop offset="1" stop-color="#8A6420"/></linearGradient><linearGradient id="fwDf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B98A2E"/><stop offset="1" stop-color="#5E4314"/></linearGradient><linearGradient id="fwGf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="fwClipF"><text x="600" y="170" text-anchor="middle">Sun Enterprise</text></clipPath></defs><text class="fw__ghost" x="600" y="170" text-anchor="middle">Sun Enterprise</text><g clip-path="url(#fwClipF)"><g class="fw__level"><path class="fw__w fw__w--back" fill="url(#fwDf)" d="M0 78 Q75 78 150 78 T300 78 Q375 78 450 78 T600 78 Q675 78 750 78 T900 78 Q975 78 1050 78 T1200 78 Q1275 78 1350 78 T1500 78 Q1575 78 1650 78 T1800 78 Q1875 78 1950 78 T2100 78 Q2175 78 2250 78 T2400 92 V260 H0Z"/><path class="fw__w" fill="url(#fwYf)" d="M0 104 Q75 92 150 104 T300 104 Q375 92 450 104 T600 104 Q675 92 750 104 T900 104 Q975 92 1050 104 T1200 104 Q1275 92 1350 104 T1500 104 Q1575 92 1650 104 T1800 104 Q1875 92 1950 104 T2100 104 Q2175 92 2250 104 T2400 104 V260 H0Z"/><path class="fw__w fw__shine" d="M0 104 Q75 92 150 104 T300 104 Q375 92 450 104 T600 104 Q675 92 750 104 T900 104 Q975 92 1050 104 T1200 104 Q1275 92 1350 104 T1500 104 Q1575 92 1650 104 T1800 104 Q1875 92 1950 104 T2100 104 Q2175 92 2250 104 T2400 104"/></g><rect class="fw__glint" x="-260" y="0" width="180" height="240" fill="url(#fwGf)" transform="skewX(-20)"/></g></svg>
+  </div>
+  <div class="wrap foot__legal">
+    <span>© 2026 Sun Enterprise, Nilaveli</span>
+    <a class="totop" href="#top">Back to top <svg class="ic ic--sm"><use href="#i-arrow"/></svg></a>
+  </div>
+</footer>
+
+<dialog class="enq" id="enq" aria-labelledby="enq-h">
+  <form class="enq__card" id="enqform" method="dialog" novalidate>
+    <button class="enq__x" type="button" id="enq-close" aria-label="Close">×</button>
+    <p class="eyebrow eyebrow--icon"><svg class="ic ic--sm"><use href="#i-doc"/></svg> Enquiry</p>
+    <h2 class="h3" id="enq-h">Book an enquiry</h2>
+    <p class="muted">Tell us what you need. The message opens in WhatsApp, ready to send.</p>
+    <div class="enq__topics" role="radiogroup" aria-label="Topic">
+      <label><input type="radio" name="topic" value="Construction" checked><span><svg class="ic"><use href="#i-home"/></svg>Construction</span></label>
+      <label><input type="radio" name="topic" value="Materials"><span><svg class="ic"><use href="#i-building"/></svg>Materials</span></label>
+      <label><input type="radio" name="topic" value="Machine hire"><span><svg class="ic"><use href="#i-dig"/></svg>Machine hire</span></label>
+      <label><input type="radio" name="topic" value="Something else"><span><svg class="ic"><use href="#i-help"/></svg>Other</span></label>
+    </div>
+    <div class="enq__grid">
+      <label class="f"><span>Your name</span><input name="name" autocomplete="name" required aria-describedby="enq-err"></label>
+      <label class="f"><span>Phone</span><input name="phone" type="tel" autocomplete="tel"></label>
+      <label class="f enq__wide"><span>Your message</span><textarea name="msg" rows="3" placeholder="What do you need, and where?"></textarea></label>
+    </div>
+    <p class="err" id="enq-err" hidden>Write your name so we know who to reply to.</p>
+    <button class="btn btn--full" type="submit"><svg class="ic ic--sm"><use href="#i-wa"/></svg> Send enquiry on WhatsApp</button>
+  </form>
+</dialog>
+
+
+
+
