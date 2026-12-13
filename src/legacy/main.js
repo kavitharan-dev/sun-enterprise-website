@@ -290,3 +290,6 @@
   ft.addEventListener("pointermove", (e) => { const r = ft.getBoundingClientRect(); f.style.setProperty("--mx", ((e.clientX - r.left) / r.width - 0.5) * 2); f.style.setProperty("--my", ((e.clientY - r.top) / r.height - 0.5) * 2); });
   ft.addEventListener("pointerleave", () => { f.style.setProperty("--mx", 0); f.style.setProperty("--my", 0); });
 })();
+
+/* wave parallax */
+(function(){var w=[].slice.call(document.querySelectorAll('.gwave,.bgw'));if(!w.length||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var t=false;function u(){t=false;var h=innerHeight;for(var i=0;i<w.length;i++){var r=w[i].getBoundingClientRect();if(r.bottom<-50||r.top>h+50)continue;var p=((r.top+r.height/2)-h/2)/h;w[i].style.setProperty('--py',Math.max(-1,Math.min(1,p)).toFixed(3))}}function q(){if(!t){t=true;requestAnimationFrame(u)}}addEventListener('scroll',q,{passive:true});addEventListener('resize',q);u()})();
