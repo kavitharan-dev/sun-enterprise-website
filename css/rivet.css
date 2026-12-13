@@ -1376,3 +1376,34 @@ body{font-weight:450;letter-spacing:-.003em;font-feature-settings:"ss01","cv11"}
 :root{--f:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
 body{font-weight:400;letter-spacing:0;font-feature-settings:normal;font-size:16.5px}
 .eyebrow,.kicker{letter-spacing:.14em}
+
+/* grand layered waves */
+.sep.gwave{height:clamp(84px,10.5vw,168px);background:var(--a);overflow:hidden;margin:-1px 0;line-height:0}
+.gwave svg{display:block;width:100%;height:100%;overflow:hidden}
+.gwave--m svg{transform:scaleX(-1)}
+.gwave .gwp--3{fill:var(--b)}
+.gwave .gwp--2{fill:color-mix(in srgb,var(--b) 82%,#c7ccd6);opacity:.75}
+.gwave .gwp--1{fill:color-mix(in srgb,var(--b) 76%,#bcc3cf);opacity:.5}
+.gwave .gwr{fill:none;stroke-width:1.5;vector-effect:non-scaling-stroke;opacity:.8}
+.gwave .lyr--1{transform:translateY(calc(var(--py,0)*-18px))}
+.gwave .lyr--2{transform:translateY(calc(var(--py,0)*-28px))}
+.gwave .lyr--3{transform:translateY(calc(var(--py,0)*-9px))}
+@keyframes gwd{to{transform:translateX(-1440px)}}
+.gwave .gw--1{animation:gwd 54s linear infinite}
+.gwave .gw--2{animation:gwd 36s linear infinite reverse}
+.gwave .gw--3{animation:gwd 24s linear infinite}
+@media (max-width:820px){.sep.gwave{height:68px}}
+@media (prefers-reduced-motion:reduce){.gwave .gw{animation:none}.gwave .lyr{transform:none!important}}
+.faq__list a{color:var(--ink);font-weight:700;text-decoration:none;background:linear-gradient(var(--y),var(--y)) 0 100%/100% 2px no-repeat;transition:background-size .25s,color .2s}
+.faq__list a:hover{background-size:100% 100%;color:var(--ink)}
+/* silver glass waves replace the orange ones */
+.gwave .gwp--2{fill:color-mix(in srgb,var(--b) 88%,#d5dae2);opacity:.8}
+.gwave .gwp--1{fill:color-mix(in srgb,var(--b) 84%,#cdd3dc);opacity:.55}
+.bgw svg{transform:translateY(calc(var(--py,0)*-24px))}
+.bgw--gold .bgw__w--3{fill:rgba(120,130,148,.05)}.bgw--gold .bgw__w--2{fill:rgba(120,130,148,.08)}.bgw--gold .bgw__w--1{fill:rgba(120,130,148,.13)}.bgw--gold .bgw__shine{stroke:rgba(150,158,172,.6)}
+.bgw--lines .bgw__w{stroke:rgba(17,21,27,.07)}.bgw--lines .bgw__shine{stroke:rgba(150,158,172,.55);stroke-width:1.5}
+.bgw--glass .bgw__w--3{fill:rgba(255,255,255,.04)}.bgw--glass .bgw__w--2{fill:rgba(220,226,238,.07)}.bgw--glass .bgw__w--1{fill:rgba(220,226,238,.11)}.bgw--glass .bgw__shine{stroke:rgba(226,231,240,.6)}
+.bgw{height:300px}.cq--svc .bgw{height:200px}
+@media (max-width:820px){.bgw{height:170px}.cq--svc .bgw{height:120px}}
+@media (prefers-reduced-motion:reduce){.bgw svg{transform:none}}
+.gwave .gwp--2{opacity:.62}.gwave .gwp--1{opacity:.38}
