@@ -1470,3 +1470,11 @@ body{font-weight:400;letter-spacing:0;font-feature-settings:normal;font-size:16.
 .cq--visit{padding-bottom:56px!important}
 .cq--visit .bgw{height:150px}
 @media (max-width:820px){.sep.gwave{height:56px}.cq{padding-bottom:64px!important}.cq--visit{padding-bottom:40px!important}.cq--visit .bgw{height:100px}}
+
+/* ===== clean curved dividers (half curve, dome, bowl) ===== */
+.sep.gwave--c{height:clamp(64px,7.5vw,116px);background:var(--a);overflow:hidden;margin:-1px 0;line-height:0}
+.gwave--c svg{display:block;width:100%;height:100%;transform:none;overflow:hidden}
+.gwave--c .cv--1{fill:var(--b)}
+.gwave--c .cv--2{fill:color-mix(in srgb,var(--b) 62%,#cfd5de);opacity:.55;transform:translateY(calc(var(--py,0)*10px))}
+@media (max-width:820px){.sep.gwave--c{height:52px}}
+@media (prefers-reduced-motion:reduce){.gwave--c .cv--2{transform:none}}
